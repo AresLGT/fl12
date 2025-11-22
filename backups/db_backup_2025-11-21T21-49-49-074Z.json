@@ -1,0 +1,52 @@
+{
+  "users": {
+    "111": {
+      "id": "111",
+      "username": "c1",
+      "customName": "Клієнт 1",
+      "role": "client",
+      "isOnline": false,
+      "lastActive": "2025-11-21T13:26:42.716Z"
+    },
+    "222": {
+      "id": "222",
+      "username": "c2",
+      "customName": "Клієнт 2",
+      "role": "client",
+      "isOnline": false,
+      "lastActive": "2025-11-21T13:26:42.717Z"
+    },
+    "333": {
+      "id": "333",
+      "username": "d1",
+      "customName": "Водій 1",
+      "role": "driver_approved",
+      "isOnline": false,
+      "balance": 0,
+      "lastActive": "2025-11-21T13:26:42.717Z"
+    },
+    "444": {
+      "id": "444",
+      "username": "d2",
+      "customName": "Водій 2",
+      "role": "driver_approved",
+      "isOnline": false,
+      "balance": 0,
+      "lastActive": "2025-11-21T13:26:42.717Z"
+    },
+    "7677921905": {
+      "id": "7677921905",
+      "username": "admin",
+      "customName": "Admin",
+      "role": "admin",
+      "isOnline": false,
+      "lastActive": "2025-11-21T13:26:42.717Z"
+    }
+  },
+  "driverCodes": [],
+  "orders": [],
+  "ratings": [],
+  "messages": [],
+  "notifications": [],
+  "rateLimits": {}
+}

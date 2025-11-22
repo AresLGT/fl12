@@ -1,0 +1,214 @@
+{
+  "users": {
+    "111": {
+      "id": "111",
+      "username": "c1",
+      "customName": "Клієнт 1",
+      "role": "client",
+      "isOnline": true,
+      "lastActive": "2025-11-21T13:22:44.762Z"
+    },
+    "222": {
+      "id": "222",
+      "username": "c2",
+      "customName": "Клієнт 2",
+      "role": "client",
+      "isOnline": true,
+      "lastActive": "2025-11-21T13:22:44.763Z"
+    },
+    "333": {
+      "id": "333",
+      "username": "d1",
+      "customName": "Водій 1",
+      "role": "driver_approved",
+      "isOnline": true,
+      "balance": 5500,
+      "lastActive": "2025-11-21T13:22:44.763Z"
+    },
+    "444": {
+      "id": "444",
+      "username": "d2",
+      "customName": "Водій 2",
+      "role": "driver_approved",
+      "isOnline": true,
+      "balance": 3000,
+      "lastActive": "2025-11-21T13:22:44.763Z"
+    },
+    "7677921905": {
+      "id": "7677921905",
+      "username": "admin",
+      "customName": "Admin",
+      "role": "admin",
+      "isOnline": true,
+      "lastActive": "2025-11-21T13:22:44.763Z"
+    }
+  },
+  "driverCodes": [],
+  "orders": [
+    {
+      "id": 11,
+      "userId": "111",
+      "fromAddress": "А",
+      "toAddress": "Б",
+      "serviceType": "Таксі 🚕",
+      "comment": "Тест",
+      "fromLat": null,
+      "fromLng": null,
+      "price": 0,
+      "driverPrice": 200,
+      "status": "completed",
+      "statusHistory": [
+        {
+          "status": "pending",
+          "timestamp": "2025-11-21T13:22:44.858Z"
+        },
+        {
+          "status": "accepted",
+          "timestamp": "2025-11-21T13:22:45.046Z"
+        },
+        {
+          "status": "price_offered",
+          "timestamp": "2025-11-21T13:22:45.343Z"
+        },
+        {
+          "status": "accepted",
+          "timestamp": "2025-11-21T13:22:45.477Z"
+        },
+        {
+          "status": "driver_arrived",
+          "timestamp": "2025-11-21T13:22:45.644Z"
+        },
+        {
+          "status": "completed",
+          "timestamp": "2025-11-21T13:22:45.789Z"
+        }
+      ],
+      "driverId": 333,
+      "createdAt": "2025-11-21T13:22:44.858Z",
+      "acceptedAt": "2025-11-21T13:22:45.477Z",
+      "completedAt": "2025-11-21T13:22:45.789Z",
+      "rating": {
+        "stars": 5,
+        "comment": "Відмінно!",
+        "ratedAt": "2025-11-21T13:22:45.940Z"
+      },
+      "eta": 8,
+      "arrivedAt": "2025-11-21T13:22:45.644Z"
+    },
+    {
+      "id": 12,
+      "userId": "222",
+      "fromAddress": "В",
+      "toAddress": "Г",
+      "serviceType": "Вантажний 🚚",
+      "comment": "Меблі",
+      "fromLat": null,
+      "fromLng": null,
+      "price": 0,
+      "driverPrice": null,
+      "status": "pending",
+      "statusHistory": [
+        {
+          "status": "pending",
+          "timestamp": "2025-11-21T13:22:46.286Z"
+        },
+        {
+          "status": "accepted",
+          "timestamp": "2025-11-21T13:22:46.449Z"
+        },
+        {
+          "status": "price_offered",
+          "timestamp": "2025-11-21T13:22:46.595Z"
+        },
+        {
+          "status": "pending",
+          "timestamp": "2025-11-21T13:22:46.790Z"
+        }
+      ],
+      "driverId": null,
+      "createdAt": "2025-11-21T13:22:46.286Z",
+      "acceptedAt": "2025-11-21T13:22:46.449Z",
+      "completedAt": null,
+      "rating": null,
+      "eta": 8
+    }
+  ],
+  "ratings": [
+    {
+      "orderId": 11,
+      "stars": 5,
+      "comment": "Відмінно!",
+      "ratedAt": "2025-11-21T13:22:45.940Z",
+      "driverId": 333
+    }
+  ],
+  "rateLimits": {
+    "111": [
+      1763731364858
+    ],
+    "222": [
+      1763731366285
+    ],
+    "111111111": [
+      1763731241266
+    ],
+    "222222222": [
+      1763730884501
+    ],
+    "904827619": [
+      1763730191247
+    ]
+  },
+  "messages": [],
+  "announcements": [],
+  "notifications": [
+    {
+      "userId": 111,
+      "text": "✅ Водій Водій 1 прийняв ваше замовлення!",
+      "type": "accepted",
+      "priority": 2,
+      "timestamp": "2025-11-21T13:22:45.055Z",
+      "read": false
+    },
+    {
+      "userId": 111,
+      "text": "💰 Водій запропонував ціну: 200 грн",
+      "type": "price_offer",
+      "priority": 3,
+      "timestamp": "2025-11-21T13:22:45.343Z",
+      "read": false
+    },
+    {
+      "userId": 111,
+      "text": "✅ Водій прибув на місце! Таймер запущено.",
+      "type": "driver_arrived",
+      "priority": 2,
+      "timestamp": "2025-11-21T13:22:45.644Z",
+      "read": false
+    },
+    {
+      "userId": 111,
+      "text": "✅ Замовлення 11 завершено!",
+      "type": "completed",
+      "priority": 3,
+      "timestamp": "2025-11-21T13:22:45.794Z",
+      "read": false
+    },
+    {
+      "userId": 222,
+      "text": "✅ Водій Водій 2 прийняв ваше замовлення!",
+      "type": "accepted",
+      "priority": 2,
+      "timestamp": "2025-11-21T13:22:46.451Z",
+      "read": false
+    },
+    {
+      "userId": 222,
+      "text": "💰 Водій запропонував ціну: 350 грн",
+      "type": "price_offer",
+      "priority": 3,
+      "timestamp": "2025-11-21T13:22:46.600Z",
+      "read": false
+    }
+  ]
+}
